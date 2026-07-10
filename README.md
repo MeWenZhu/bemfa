@@ -1,0 +1,2 @@
+针对Home Assistant安装的Bemfa 各种报错
+替换掉custom_components/bemfa目录下的所有文件即可
